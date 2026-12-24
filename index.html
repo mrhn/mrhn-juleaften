@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Juleaften: and og flæskesteg</title>
+<meta name="claude:search" content="Madplan for juleaften med and og flæskesteg i samme ovn, klar kl. 18:30. Todo-liste til at krydse af, tidsplan med kolonner for kød, kartofler og sovs, og en tabel med kernetemperaturer.">
+<style>
+  :root { color-scheme: light dark; --bg: #fbfaf7; --fg: #1f2421; --muted: #5c655f; --line: #dcdcd3; --accent: #a3242b; --now: #f6e3e1; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #171a18; --fg: #eeeee8; --muted: #a5ada7; --line: #363c38; --accent: #f08a86; --now: #41272a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0 auto; max-width: 620px; padding: 24px 16px 48px; background: var(--bg); color: var(--fg); font: 18px/1.45 system-ui, sans-serif; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 36px 0 8px; }
+  p { margin: 0; color: var(--muted); }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; vertical-align: top; padding: 11px 8px; border-bottom: 1px solid var(--line); }
+  thead th { font-size: .85rem; color: var(--muted); font-weight: 600; }
+  .plan { table-layout: fixed; }
+  .plan th:nth-child(1) { width: 17%; }
+  .plan th:nth-child(3) { width: 21%; }
+  .plan th:nth-child(4) { width: 21%; }
+  .plan td + td, .plan thead th + th, .plan td { border-left: 1px solid var(--line); }
+  .temps td { white-space: nowrap; }
+  @media (max-width: 480px) {
+    body { padding: 20px 12px 40px; }
+    table { font-size: .9rem; }
+    th, td { padding: 9px 6px; }
+    thead th { font-size: .8rem; }
+  }
+  .plan tr.now { background: var(--now); }
+  .plan tr.now th { color: var(--accent); }
+  .todo { list-style: none; margin: 0; padding: 0; }
+  .todo li { border-bottom: 1px solid var(--line); }
+  .todo label { display: flex; align-items: center; gap: 12px; padding: 11px 6px; cursor: pointer; }
+  .todo input { width: 22px; height: 22px; margin: 0; accent-color: var(--accent); }
+  .todo input:checked + span { text-decoration: line-through; color: var(--muted); }
+  .done { color: var(--accent); font-weight: 700; }
+  .note { margin-top: 10px; font-size: .95rem; }
+</style>
+</head>
+<body>
+<h1>Juleaften: and og flæskesteg</h1>
+<p>Vi spiser kl. 18:30</p>
+
+<h2>Todo</h2>
+<ul class="todo">
+  <li><label><input type="checkbox" id="fyld"> <span>Gør fyld klar: svesker, æbler (Emma)</span></label></li>
+  <li><label><input type="checkbox" id="fond"> <span>Gør fonden til and klar</span></label></li>
+  <li><label><input type="checkbox" id="jordbaersovs"> <span>Husk jordbærsovs</span></label></li>
+  <li><label><input type="checkbox" id="karamel"> <span>Husk karamel</span></label></li>
+</ul>
+
+<h2>Tidsplan</h2>
+<table class="plan">
+  <thead>
+    <tr><th scope="col">Tid</th><th scope="col">And og flæskesteg</th><th scope="col">Kartofler</th><th scope="col">Sovs</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">14:30</th><td>And ud af køl</td><td></td><td></td></tr>
+    <tr><th scope="row">15:00</th><td>Flæskesteg ud, ovn på 200° varmluft</td><td></td><td></td></tr>
+    <tr><th scope="row">15:15</th><td>Fyld and, overhæld med kogende vand</td><td></td><td></td></tr>
+    <tr><th scope="row">15:30</th><td>And ind, ryg opad, 3 dl vand i fad</td><td></td><td></td></tr>
+    <tr><th scope="row">16:00</th><td>Flæskesteg ind, svær nedad, 3 dl vand i fad</td><td></td><td></td></tr>
+    <tr><th scope="row">16:20</th><td>Vend begge</td><td></td><td></td></tr>
+    <tr><th scope="row">16:30</th><td></td><td></td><td>Kog rødvin ind</td></tr>
+    <tr><th scope="row">16:50</th><td>And op på rist</td><td></td><td></td></tr>
+    <tr><th scope="row">17:10</th><td>Begge ud og hvile, ovn på 250°</td><td></td><td></td></tr>
+    <tr><th scope="row">17:20</th><td></td><td></td><td>Hæld fond i</td></tr>
+    <tr><th scope="row">17:35</th><td>Flæskesteg ind</td><td></td><td></td></tr>
+    <tr><th scope="row">17:40</th><td>And ind</td><td>Start</td><td></td></tr>
+    <tr><th scope="row">17:50</th><td>Begge ud og hvile</td><td></td><td></td></tr>
+    <tr><th scope="row">18:15</th><td>Skær ud</td><td></td><td></td></tr>
+    <tr><th scope="row">18:25</th><td></td><td>Færdige</td><td></td></tr>
+    <tr><th scope="row">18:30</th><td colspan="3"><strong>Spis</strong></td></tr>
+  </tbody>
+</table>
+
+<h2>Temperaturer</h2>
+<table class="temps">
+  <thead>
+    <tr><th scope="col"></th><th scope="col">Ud 17:10</th><th scope="col">Færdig 17:50</th><th scope="col">Stiger til</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">Kamsteg</th><td>50°</td><td class="done">62°</td><td>ca. 65°</td></tr>
+    <tr><th scope="row">And, lår</th><td>75°</td><td class="done">78-80°</td><td>ca. 80-82°</td></tr>
+    <tr><th scope="row">And, bryst</th><td>66-68°</td><td class="done">72-75°</td><td>ca. 74-77°</td></tr>
+  </tbody>
+</table>
+<p class="note">Temperaturen bestemmer, ikke klokken. Fyldet i anden skal nå 75°. Kødet hviler utildækket.</p>
+
+<script>
+  // Remembers ticked items on this phone
+  document.querySelectorAll('.todo input').forEach(box => {
+    try { box.checked = localStorage.getItem('todo-' + box.id) === '1'; } catch {}
+    box.addEventListener('change', () => {
+      try { localStorage.setItem('todo-' + box.id, box.checked ? '1' : '0'); } catch {}
+    });
+  });
+
+  // Marks the current step on 24 December
+  const rows = [...document.querySelectorAll('.plan tbody tr')];
+  function mark() {
+    const d = new Date();
+    const isChristmasEve = d.getMonth() === 11 && d.getDate() === 24;
+    const now = d.getHours() * 60 + d.getMinutes();
+    let current = null;
+    for (const row of rows) {
+      const [h, m] = row.cells[0].textContent.split(':').map(Number);
+      if (h * 60 + m <= now) current = row;
+    }
+    rows.forEach(row => row.classList.toggle('now', isChristmasEve && row === current));
+  }
+  mark();
+  setInterval(mark, 15000);
+</script>
+</body>
+</html>
